@@ -18,6 +18,7 @@
 		<meta name="twitter:description" content="Convert .acislove files to standard ACNH patterns for use with save editors. Drag and drop, preview, and download — all in your browser." />
 
 		<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍃</text></svg>" />
+		<link rel="stylesheet" href="./src/style.css" />
 
 		<script type="importmap">
 			{
@@ -41,7 +42,7 @@
 			<div id="drop-zone">
 				<span class="icon">📁</span>
 				<div class="label">Drop your .acislove file here</div>
-				<div class="sublabel">or click to browse &mdash; multiple files OK</div>
+				<div class="sublabel">or click to browse &mdash; converts automatically, multiple files OK</div>
 				<input type="file" id="file-input" accept=".acislove" multiple />
 			</div>
 
@@ -63,6 +64,6 @@
 			Patterns are converted locally in your browser &mdash; nothing is uploaded.
 		</footer>
 
-		<script type="module" src="/src/main.js"></script>
+		<script type="module" src="./src/main.js"></script>
 	</body>
 </html>
